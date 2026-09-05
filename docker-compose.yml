@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: revenuepilot
+      POSTGRES_PASSWORD: revenuepilot_dev_pw
+      POSTGRES_DB: revenuepilot
+    ports:
+      - "5432:5432"
+    volumes:
+      - revenuepilot_pgdata:/var/lib/postgresql/data
+      - ./backend/docker/initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U revenuepilot -d revenuepilot"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  revenuepilot_pgdata:
