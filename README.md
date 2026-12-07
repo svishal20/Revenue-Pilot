@@ -8,7 +8,7 @@ Built for the Razorpay AI Buildathon (Track 01: AI Growth and Agentic Commerce).
 
 ## Demo
 
-[Watch the demo video]((https://github.com/user-attachments/assets/480d8b65-6e56-4039-8c11-c89a5603f597) (about 3 minutes, with narration)
+[Watch the demo video](https://github.com/user-attachments/assets/480d8b65-6e56-4039-8c11-c89a5603f597) (about 3 minutes, with narration)
 
 The demo walks through the dashboard, ranked failed payments, the policy engine's approval decision, and the action record.
 
